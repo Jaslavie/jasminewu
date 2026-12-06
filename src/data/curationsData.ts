@@ -129,14 +129,14 @@ export const curationsData: CurationData = {
     },
     {
       title: "Del Cerro Park, Palos Verdes",
-      link: "/",
+      link: "",
     },
     {
       title: "The Huntington, San Marino",
       link: "https://www.huntington.org/",
     },
     {
-      title: "Berth Coffee basement, tokyo",
+      title: "Berth Coffee basement, Tokyo",
       link: "https://www.instagram.com/berthcoffee_tokyo/",
     },
   ],

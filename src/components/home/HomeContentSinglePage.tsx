@@ -239,9 +239,7 @@ export default function HomeContentSinglePage() {
         {/* Main Content Area */}
         <div className="flex-1 flex items-start lg:items-center justify-center min-h-0 overflow-hidden">
           {/* Centered Container - nav + divider + content + planet */}
-          <div
-            className={pageLayoutClasses.innerWrapper}
-          >
+          <div className={pageLayoutClasses.innerWrapper}>
             {/* Left Nav - Aligned to top of content */}
             <div className={pageLayoutClasses.navWidth}>
               <HomeLeftNav />
@@ -253,7 +251,7 @@ export default function HomeContentSinglePage() {
             {/* Content */}
             <div
               ref={contentRef}
-              className={`w-full max-w-[36rem] xl:max-w-[29vw] ${pageLayoutClasses.contentContainer}`}
+              className={`w-full max-w-[38rem] ${pageLayoutClasses.contentContainer}`}
               style={{
                 ...pageContentStyle,
                 opacity: showContent ? 1 : 0,
@@ -277,9 +275,9 @@ export default function HomeContentSinglePage() {
               </div>
 
               <p>
-                I work on research to understand how agents construct and reason
-                over internal models of the world, particularly under ambiguous
-                and adversarial conditions
+                I work on research to better understand how agents construct and
+                reason over internal models of the world, particularly under
+                ambiguous and adversarial conditions
                 <Citation
                   number={1}
                   content={
@@ -313,20 +311,20 @@ export default function HomeContentSinglePage() {
                     </>
                   }
                 />
-                . I am interested in how language models encode knowledge and
-                uncertainty, the underlying geometry of these representations,
-                and its applications toward more interpretable multi-agent
-                simulations.
+                . I am interested in how knowledge is encoded inside of LLMs and
+                latent world models, the underlying geometry of these
+                representations, and its applications toward more interpretable
+                multi-agent simulations.
               </p>
 
               <p>
-                I currently work on spatial reasoning models for{" "}
+                I currently work on robotics research at the{" "}
                 <Link href="https://robotics.eng.uci.edu/">
-                  dexterous manipulation
+                  Center for Resilient Autonomous Systems (RISE)
                 </Link>{" "}
-                , study cs and cognition at UC Irvine, and am [trying to] read as
-                much as possible
-                <Citation
+                and study computer science and cognitive sciences at UC Irvine.
+                {/* and am [trying to] read as much as possible */}
+                {/* <Citation
                   number={2}
                   content={
                     <>
@@ -350,27 +348,26 @@ export default function HomeContentSinglePage() {
                         Eclipse of Reason
                       </a>{" "}
                       - Max Horkheimer).
-                    </>
+                    </> 
                   }
-                />
-                . Most recently I worked on{" "}
-                <Link href="https://en.wikipedia.org/wiki/Wargame">
-                  wargames
-                </Link>{" "}
-                and military operation planning at{" "}
+                />*/}{" "}
+                Previously, I was at{" "}
                 <Link href="https://time.com/6691662/ai-ukraine-war-palantir/">
                   Palantir
-                </Link>{" "}
-                and <Link href="https://www.gallatin.ai/">Gallatin</Link>, and
-                decision-making frameworks for lunar navigation with NASA JSC.
+                </Link>
+                , where I worked on entity knowledge representation for{" "}
+                <Link href="https://en.wikipedia.org/wiki/Wargame">
+                  wargame simulations
+                </Link>
+                , and at <Link href="https://www.gallatin.ai/">Gallatin</Link>,
+                where I worked across r&d and product for military operation
+                planning. I also did research on decision-making frameworks for
+                lunar navigation in collaboration with NASA JSC.
               </p>
               <p>
-                In my free time, I enjoy cafe-hopping, studying military history
-                and philosophy, and{" "}
-                <Link href="https://www.notion.so/bookshelf-31274d39a48380c1a3edf6d3eeab9f50?showMoveTo=true&saveParent=true">
-                  rabbit-holing
-                </Link>{" "}
-                down life's infinite puzzles.
+                In my free time, I enjoy studying military history (particularly
+                the strategic and psychological dimensions of warfare during
+                WWII) and philosophy.
               </p>
               {/* Social Links */}
               <div className="flex flex-row items-center gap-2 font-serif">
@@ -378,7 +375,10 @@ export default function HomeContentSinglePage() {
                 <p className="flex flex-row gap-4">
                   <Link href="mailto:jasminqw@uci.edu">Mail</Link>
                   <Link href="https://linkedin.com/in/jaslavie">Linkedin</Link>
-                  <Link href="https://x.com/jaslavie">X</Link>
+                  {/* <Link href="https://x.com/jaslavie">X</Link>  */}
+                  <Link href="https://scholar.google.com/citations?user=wOXvS5AAAAAJ&hl=en&authuser=1">
+                    Google Scholar
+                  </Link>
                   <Link href="https://github.com/jaslavie">Github</Link>
                 </p>
               </div>
