@@ -4,7 +4,6 @@ export const ROUTES = {
   curations: "/curations",
   library: "/library",
   writing: "/writing",
-  writingOld: "/writing-old",
 } as const;
 
 export const NAV_ITEMS = [
@@ -37,18 +36,11 @@ export function usesIntegratedChrome(pathname: string): boolean {
   if (pathname.startsWith(`${ROUTES.writing}/`) || pathname === ROUTES.writing) {
     return true;
   }
-  if (
-    pathname === ROUTES.writingOld ||
-    pathname.startsWith(`${ROUTES.writingOld}/`)
-  ) {
-    return true;
-  }
   if (pathname.startsWith(`${ROUTES.projects}/`)) return true;
   return false;
 }
 
 export function shouldHideMobileNav(pathname: string): boolean {
-  if (pathname.startsWith(`${ROUTES.writingOld}/`)) return true;
   if (pathname.startsWith(`${ROUTES.projects}/`)) return true;
   return false;
 }

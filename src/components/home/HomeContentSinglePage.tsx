@@ -275,10 +275,10 @@ export default function HomeContentSinglePage() {
               </div>
 
               <p>
-                I work on research to better understand how agents construct and
-                reason over internal models of the world, particularly under
-                ambiguous and adversarial conditions
-                <Citation
+                I research how models build and reason over internal
+                representations of the physical world, particularly in ambiguous
+                and adversarial environments
+                {/* <Citation
                   number={1}
                   content={
                     <>
@@ -310,11 +310,11 @@ export default function HomeContentSinglePage() {
                       </a>
                     </>
                   }
-                />
-                . I am interested in how knowledge is encoded inside of LLMs and
-                latent world models, the underlying geometry of these
-                representations, and its applications toward more interpretable
-                multi-agent simulations.
+                /> */}
+                . I am interested in how knowledge is encoded in LLMs and latent
+                world models, the geometry and disentanglement of these
+                representations, and their applications to more interpretable,
+                cognitively inspired intelligence.
               </p>
 
               <p>
@@ -360,7 +360,7 @@ export default function HomeContentSinglePage() {
                   wargame simulations
                 </Link>
                 , and at <Link href="https://www.gallatin.ai/">Gallatin</Link>,
-                where I worked across r&d and product for military operation
+                where I worked across R&D and product for military operation
                 planning. I also did research on decision-making frameworks for
                 lunar navigation in collaboration with NASA JSC.
               </p>

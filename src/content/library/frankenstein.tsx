@@ -62,7 +62,7 @@ export default function FrankensteinNote() {
 
       <p>
         To refresh our memories, quoting directly from the back cover of the{" "}
-        <NoteLink href="https://www.amazon.com/dp/0143105035?lv=shuf&channelId=500&plpRedirect=mhFallback">
+        <NoteLink href="https://www.amazon.com/Frankenstein-Mary-Shelley/dp/0141439475">
           Penguin edition
         </NoteLink>
         : Frankenstein is &ldquo;a devastating exploration of the limits of

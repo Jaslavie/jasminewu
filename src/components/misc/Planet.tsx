@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useCallback, useState } from "react";
 import { createPortal } from "react-dom";
 import planetLinks from "@/data/planetLinks.json";
+import LinkPreviewCard from "@/components/ui/LinkPreviewCard";
 
 interface PlanetLink {
   title: string;
@@ -250,67 +251,20 @@ const ASCIIArtAnimation: React.FC<ASCIIArtAnimationProps> = ({
     transition: "opacity 0.5s ease-in-out",
   };
 
-  const hoverCard = hoveredLink && mounted ? createPortal(
-    <div
-      className="fixed z-[10000] pointer-events-none"
-      style={{
-        top: cardPos.top,
-        left: cardPos.left,
-        transform: "translate(-50%, -110%)",
-      }}
-    >
-      <div
-        style={{
-          width: 180,
-          maxWidth: 180,
-          background: "#0d0d0d",
-          border: "1px solid rgba(255,255,255,0.15)",
-          boxShadow: "0 4px 16px rgba(0,0,0,0.5)",
-          fontFamily: "'EB Garamond', serif",
-          overflow: "hidden",
-        }}
-      >
-        {hoveredLink.image && (
-          <img
-            src={hoveredLink.image}
-            alt=""
-            style={{
-              width: "100%",
-              height: 72,
-              maxHeight: 72,
-              objectFit: "cover",
-              display: "block",
-            }}
-          />
-        )}
-        <div style={{ padding: "8px 12px" }}>
-          <div
-            style={{
-              color: "#fff",
-              fontSize: 13,
-              lineHeight: 1.4,
-              fontWeight: 500,
-            }}
-          >
-            {hoveredLink.title}
-          </div>
-          {hoveredLink.description && (
-            <div
-              style={{
-                color: "rgba(255,255,255,0.6)",
-                fontSize: 11,
-                lineHeight: 1.4,
-                marginTop: 4,
-              }}
-            >
-              {hoveredLink.description}
-            </div>
-          )}
-        </div>
-      </div>
-    </div>,
-    document.body
-  ) : null;
+  const hoverCard =
+    hoveredLink && mounted
+      ? createPortal(
+          <LinkPreviewCard
+            compact
+            title={hoveredLink.title}
+            description={hoveredLink.description}
+            image={hoveredLink.image}
+            top={cardPos.top}
+            left={cardPos.left}
+          />,
+          document.body,
+        )
+      : null;
 
   return (
     <>

@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "scrape-links": "node scripts/scrape-planet-links.mjs",
-    "dev": "node scripts/scrape-planet-links.mjs && next dev",
-    "build": "node scripts/scrape-planet-links.mjs && next build",
+    "scrape-previews": "node scripts/scrape-link-previews.mjs",
+    "dev": "node scripts/scrape-planet-links.mjs && node scripts/scrape-link-previews.mjs && next dev",
+    "build": "node scripts/scrape-planet-links.mjs && node scripts/scrape-link-previews.mjs && next build",
     "start": "next start",
     "lint": "next lint"
   },

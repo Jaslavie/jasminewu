@@ -5,6 +5,8 @@ interface ArticleHeaderProps {
   title: string;
   date: string;
   readingTime?: string;
+  /** Optional line above the title, e.g. last updated. */
+  eyebrow?: string;
   featuredImage?: {
     url: string;
     alt?: string;
@@ -18,6 +20,7 @@ export default function ArticleHeader({
   title,
   date,
   readingTime,
+  eyebrow,
   featuredImage,
   muted = false,
   titleLowercase = true,
@@ -30,21 +33,33 @@ export default function ArticleHeader({
     ? "flex items-center gap-2 text-md text-white/[0.15]"
     : "flex items-center gap-2 text-md text-[var(--color-text-muted)]";
 
+  const eyebrowClass = muted
+    ? "mb-3 text-sm text-white/[0.15]"
+    : "mb-3 text-sm text-[var(--color-text-muted)]";
+
   return (
     <>
       <div className="mb-[52px]">
+        {eyebrow ? (
+          <p
+            className={eyebrowClass}
+            style={{ fontFamily: pageContentStyle.fontFamily }}
+          >
+            {eyebrow}
+          </p>
+        ) : null}
         <h1 className={titleClass} style={{ fontFamily: pageContentStyle.fontFamily }}>
           {title}
         </h1>
-        <div className={metaClass} style={{ fontFamily: pageContentStyle.fontFamily }}>
-          <p className="text-inherit">{date}</p>
-          {readingTime ? (
-            <>
-              <span className="text-inherit">•</span>
+        {date || readingTime ? (
+          <div className={metaClass} style={{ fontFamily: pageContentStyle.fontFamily }}>
+            {date ? <p className="text-inherit">{date}</p> : null}
+            {date && readingTime ? <span className="text-inherit">•</span> : null}
+            {readingTime ? (
               <p className="text-inherit">{readingTime} min read</p>
-            </>
-          ) : null}
-        </div>
+            ) : null}
+          </div>
+        ) : null}
       </div>
 
       {featuredImage ? (

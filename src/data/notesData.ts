@@ -5,6 +5,8 @@ export type NoteMeta = {
   readingTime?: string;
   externalUrl?: string;
   isPinned?: boolean;
+  /** When set, body is fetched live from this Google Doc id. */
+  googleDocId?: string;
   featuredImage?: {
     url: string;
     alt?: string;
@@ -13,25 +15,19 @@ export type NoteMeta = {
 };
 
 export const notes: NoteMeta[] = [
-  // {
-  //   id: "principles",
-  //   title: "Principles",
-  //   subtitle: "02-18-25",
-  //   readingTime: "4",
-  //   isPinned: true,
-  // },
+  {
+    id: "recently",
+    title: "What I've been thinking about recently",
+    subtitle: "",
+    isPinned: true,
+    googleDocId: "1A3W54OFgIw5H7xEw_GqKCj6pcMkmZlW5XcZ9fdU_pAw",
+  },
   {
     id: "aesthetics",
     title: "Aesthetics",
     subtitle: "06-02-26",
     readingTime: "2",
   },
-  // {
-  //   id: "bucketlist",
-  //   title: "Bucketlist",
-  //   subtitle: "05-27-26",
-  //   readingTime: "1",
-  // },
   {
     id: "living-ecosystems",
     title: "Living Ecosystems",
@@ -47,7 +43,6 @@ export const notes: NoteMeta[] = [
     title: "Principles",
     subtitle: "02-18-25",
     readingTime: "4",
-    // isPinned: true,
   },
   {
     id: "outsized-bets",
@@ -55,17 +50,4 @@ export const notes: NoteMeta[] = [
     subtitle: "02-09-25",
     externalUrl: "https://substack.com/home/post/p-156802970",
   },
-  // {
-  //   id: "little-infinities",
-  //   title: "Little Infinities",
-  //   subtitle: "01-18-25",
-  //   readingTime: "3",
-  // },
-  // {
-  //   id: "sandbox",
-  //   title: "The world is your sandbox",
-  //   subtitle: "03-10-22",
-  //   externalUrl:
-  //     "https://medium.com/@Jaslavie/minecraft-creative-mode-or-survival-mode-70656cdc0f39",
-  // },
 ];

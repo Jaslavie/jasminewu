@@ -1,14 +1,12 @@
 import type { ComponentType } from "react";
 import AestheticsContent from "./aesthetics";
-// import BucketlistContent from "./bucketlist";
-// import LittleInfinitiesContent from "./little-infinities";
 import LivingEcosystemsContent from "./living-ecosystems";
 import PrinciplesContent from "./principles";
+import ThinkingRecentlyContent from "./recently";
 
 export const noteComponentsById: Record<string, ComponentType> = {
+  recently: ThinkingRecentlyContent,
   aesthetics: AestheticsContent,
-  // bucketlist: BucketlistContent,
-  // "little-infinities": LittleInfinitiesContent,
   "living-ecosystems": LivingEcosystemsContent,
   principles: PrinciplesContent,
 };

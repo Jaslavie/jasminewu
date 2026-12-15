@@ -10,6 +10,10 @@ import NoteListItem from "@/components/notes/NoteListItem";
 import NotePanelToolbar from "@/components/notes/NotePanelToolbar";
 import { notes } from "@/data/notesData";
 import { getNoteContent } from "@/content/notes";
+import {
+  GoogleDocArticle,
+  loadGoogleDoc,
+} from "@/components/notes/GoogleDocNote";
 
 const SCROLL_EDGE_THRESHOLD_PX = 96;
 
@@ -90,13 +94,15 @@ function NotePreviewPanel({
         isExpanded ? "w-full" : "w-full lg:w-1/2 lg:max-h-full"
       }`}
       style={{
-        opacity: activeNote && NoteContent ? 1 : 0,
+        opacity: activeNote && (NoteContent || activeNote.googleDocId) ? 1 : 0,
         transition:
           "opacity 200ms ease-out, width 300ms ease-out, max-width 300ms ease-out, margin 300ms ease-out",
       }}
     >
       <div className="relative flex h-full min-h-0 w-full flex-col">
-        {displayIndex !== null && activeNote && NoteContent ? (
+        {displayIndex !== null &&
+        activeNote &&
+        (NoteContent || activeNote.googleDocId) ? (
           <div
             key={`${activeNote.id}-toolbar`}
             className="note-content-fade-in pointer-events-none z-30 flex shrink-0 justify-start pb-5 pr-1 transition-[filter,transform] duration-300 ease-out lg:justify-end"
@@ -138,7 +144,7 @@ function NotePreviewPanel({
             .filter(Boolean)
             .join(" ")}
         >
-          {activeNote && NoteContent ? (
+          {activeNote && (NoteContent || activeNote.googleDocId) ? (
             <div
               key={`${activeNote.id}-${isPreview ? "preview" : "selected"}`}
             className={[
@@ -148,15 +154,24 @@ function NotePreviewPanel({
               .filter(Boolean)
               .join(" ")}
             >
-              <NoteArticle
-                title={activeNote.title}
-                subtitle={activeNote.subtitle}
-                readingTime={activeNote.readingTime}
-                featuredImage={activeNote.featuredImage}
-                muted={isPreview}
-              >
-                <NoteContent />
-              </NoteArticle>
+              {activeNote.googleDocId ? (
+                <GoogleDocArticle
+                  title={activeNote.title}
+                  endpoint={`/api/writing/${activeNote.id}`}
+                  featuredImage={activeNote.featuredImage}
+                  muted={isPreview}
+                />
+              ) : NoteContent ? (
+                <NoteArticle
+                  title={activeNote.title}
+                  subtitle={activeNote.subtitle}
+                  readingTime={activeNote.readingTime}
+                  featuredImage={activeNote.featuredImage}
+                  muted={isPreview}
+                >
+                  <NoteContent />
+                </NoteArticle>
+              ) : null}
             </div>
           ) : null}
         </div>
@@ -171,6 +186,9 @@ interface NotesContentProps {
 
 export default function NotesContent({ activeNoteId }: NotesContentProps = {}) {
   const [showList, setShowList] = useState(false);
+  const [googleDocDates, setGoogleDocDates] = useState<Record<string, string>>(
+    {},
+  );
 
   const initialIndex = activeNoteId
     ? notes.findIndex((n) => n.id === activeNoteId)
@@ -187,6 +205,32 @@ export default function NotesContent({ activeNoteId }: NotesContentProps = {}) {
   useEffect(() => {
     const timer = setTimeout(() => setShowList(true), 150);
     return () => clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    const googleNotes = notes.filter((note) => note.googleDocId);
+    if (googleNotes.length === 0) return;
+
+    let cancelled = false;
+
+    async function loadDates() {
+      const entries = await Promise.all(
+        googleNotes.map(async (note) => {
+          const data = await loadGoogleDoc(`/api/writing/${note.id}`);
+          return [note.id, data.lastUpdatedShort ?? ""] as const;
+        }),
+      );
+
+      if (cancelled) return;
+      setGoogleDocDates(
+        Object.fromEntries(entries.filter(([, date]) => Boolean(date))),
+      );
+    }
+
+    loadDates();
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   useEffect(() => {
@@ -374,7 +418,11 @@ export default function NotesContent({ activeNoteId }: NotesContentProps = {}) {
                           <NoteListItem
                             key={note.id}
                             title={note.title}
-                            subtitle={note.subtitle}
+                            subtitle={
+                              note.googleDocId
+                                ? googleDocDates[note.id] ?? "--/--/--"
+                                : note.subtitle
+                            }
                             index={index}
                             isSelected={selectedIndex === index}
                             isPinned={note.isPinned}

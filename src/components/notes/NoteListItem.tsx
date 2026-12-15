@@ -22,7 +22,7 @@ function PinIcon() {
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="inline-block shrink-0 text-white/40 group-hover:text-white/70 transition-colors rotate-45 translate-y-[-1px]"
+      className="pointer-events-none inline-block shrink-0 text-white/40 rotate-45 translate-y-[-1px]"
       aria-label="Pinned note"
     >
       <line x1="12" y1="17" x2="12" y2="22" />
