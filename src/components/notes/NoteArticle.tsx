@@ -8,6 +8,7 @@ interface NoteArticleProps {
   title: string;
   subtitle: string;
   readingTime?: string;
+  isDraft?: boolean;
   eyebrow?: string;
   featuredImage?: {
     url: string;
@@ -29,6 +30,7 @@ export default function NoteArticle({
   title,
   subtitle,
   readingTime,
+  isDraft,
   eyebrow,
   featuredImage,
   children,
@@ -53,6 +55,7 @@ export default function NoteArticle({
           title={title}
           date={subtitle}
           readingTime={readingTime}
+          isDraft={isDraft}
           eyebrow={eyebrow}
           featuredImage={featuredImage}
           muted
@@ -73,6 +76,7 @@ export default function NoteArticle({
         title={title}
         date={subtitle}
         readingTime={readingTime}
+        isDraft={isDraft}
         eyebrow={eyebrow}
         featuredImage={featuredImage}
         titleLowercase={false}

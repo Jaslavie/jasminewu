@@ -37,10 +37,16 @@ function CurationColumn({ title, items, isVisible }: CurationColumnProps) {
         {items.map((item, index) => (
           <div
             key={index}
-            className="flex items-center gap-2"
+            className="flex items-center gap-1 [&_.citation]:ml-0"
             style={{ color: "#B7B7B7" }}
           >
             <ChaosLink href={item.link}>{item.title.toLowerCase()}</ChaosLink>
+            {item.citation ? (
+              <Citation
+                number={item.citation.number}
+                content={item.citation.content}
+              />
+            ) : null}
           </div>
         ))}
       </div>
@@ -136,26 +142,9 @@ export default function CurationsContent() {
                   Appreciator of scandinavian architecture, analog
                   systems, handwritten letters, and nostalgic imagery.
                 </p>
-                <p className="[&_.citation]:ml-0">
+                <p>
                   This is a [growing] collection of artifacts that resonate with
-                  me, and humans that inspire me{" "}
-                  <Citation
-                    number={1}
-                    content={
-                      <>
-                        I value sustained patience: the decade-long quiet work
-                        without recognition.
-                        <br />
-                        The greatest artists and thinkers create beyond the
-                        spotlight, but then are seen all at once like{" "}
-                        <ChaosLink href="https://www.mothfund.com/manifesto">
-                          moths
-                        </ChaosLink>
-                        . Nearly all these individuals fit this mold.
-                      </>
-                    }
-                  />
-                  .
+                  me, and humans that inspire me.
                 </p>
               </div>
 

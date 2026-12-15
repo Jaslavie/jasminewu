@@ -1,6 +1,13 @@
+import type { ReactNode } from "react";
+import ChaosLink from "@/components/ui/Link";
+
 export interface CurationItem {
   title: string;
   link: string;
+  citation?: {
+    number: number;
+    content: ReactNode;
+  };
 }
 
 export interface CurationData {
@@ -81,6 +88,18 @@ export const curationsData: CurationData = {
     {
       title: "Dune II",
       link: "https://www.imdb.com/title/tt15239678/",
+      citation: {
+        number: 1,
+        content: (
+          <>
+            Particularly, the{" "}
+            <ChaosLink href="https://www.youtube.com/watch?v=pS8JQ4Q20M4">
+              Harkonnen arena
+            </ChaosLink>{" "}
+            scene.
+          </>
+        ),
+      },
     },
     {
       title: "Backrooms",
@@ -110,7 +129,6 @@ export const curationsData: CurationData = {
       title: "The Last of Us",
       link: "https://www.imdb.com/title/tt3581920/",
     },
-
   ],
 
   //* ========== Places ==========

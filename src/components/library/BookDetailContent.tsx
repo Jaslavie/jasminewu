@@ -206,6 +206,7 @@ export default function BookDetailContent({ book }: BookDetailContentProps) {
                             title={book.noteTitle || book.title}
                             subtitle={book.subtitle}
                             readingTime={book.readingTime}
+                            isDraft={book.isDraft}
                           >
                             <BookNoteContent />
                           </NoteArticle>

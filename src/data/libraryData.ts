@@ -8,6 +8,7 @@ export interface Book {
   noteTitle?: string;
   subtitle: string; // Date string e.g. "08-28-26"
   readingTime?: string;
+  isDraft?: boolean;
   isActive?: boolean; // Only true for active books with dedicated pages
   layout: {
     // Relative positioning on canvas (percentage based across 0-100)
@@ -18,6 +19,7 @@ export interface Book {
     floatDelay: number; // seconds
     floatDuration: number; // seconds
     floatVariant: 1 | 2 | 3 | 4;
+    zIndex?: number;
   };
 }
 
@@ -130,17 +132,21 @@ export const books: Book[] = [
     year: "1981",
     link: "https://example.com",
     coverImage: "/library/simulacra.png",
-    noteTitle: "Simulacra and Simulation",
-    subtitle: "—",
-    readingTime: "4",
+    noteTitle:
+      "Simulacra and Simulation: Hyperpersonalization and Living with Artificial Agents",
+    subtitle: "09-16-26",
+    readingTime: "7",
+    isDraft: true,
+    isActive: true,
     layout: {
-      x: 63,
-      y: 44,
-      rotation: -4.0,
-      scale: 1.0,
-      floatDelay: 1.5,
-      floatDuration: 8.1,
-      floatVariant: 4,
+      x: 67,
+      y: 74,
+      rotation: 4.5,
+      scale: 1.03,
+      floatDelay: 1.4,
+      floatDuration: 7.8,
+      floatVariant: 2,
+      zIndex: 20,
     },
   },
   {
@@ -182,13 +188,13 @@ export const books: Book[] = [
     subtitle: "—",
     coverImage: "/library/coming-soon.png",
     layout: {
-      x: 67,
-      y: 74,
-      rotation: 4.5,
-      scale: 1.03,
-      floatDelay: 1.4,
-      floatDuration: 7.8,
-      floatVariant: 2,
+      x: 63,
+      y: 44,
+      rotation: -4.0,
+      scale: 1.0,
+      floatDelay: 1.5,
+      floatDuration: 8.1,
+      floatVariant: 4,
     },
   },
 ];

@@ -14,6 +14,21 @@ import {
 
 const SHOW_MS = 120;
 const HIDE_MS = 80;
+const CARD_WIDTH = 240;
+const VIEWPORT_PAD = 12;
+
+function positionAboveAnchor(anchor: HTMLAnchorElement) {
+  const rect = anchor.getBoundingClientRect();
+  const half = CARD_WIDTH / 2;
+  const left = Math.min(
+    Math.max(rect.left + rect.width / 2, half + VIEWPORT_PAD),
+    window.innerWidth - half - VIEWPORT_PAD,
+  );
+  return {
+    top: Math.max(rect.top, VIEWPORT_PAD),
+    left,
+  };
+}
 
 export default function LinkPreviewHost({
   children,
@@ -64,15 +79,10 @@ export default function LinkPreviewHost({
       if (anchor.closest('[data-note-muted="true"]')) return;
       const preview = lookupPreview(previews, href);
       if (!preview) return;
-      const rect = anchor.getBoundingClientRect();
       anchorRef.current = anchor;
       setHover({
         preview,
-        top: Math.max(rect.top, 8),
-        left: Math.min(
-          Math.max(rect.left + rect.width / 2, 130),
-          window.innerWidth - 130,
-        ),
+        ...positionAboveAnchor(anchor),
       });
     },
     [previews],

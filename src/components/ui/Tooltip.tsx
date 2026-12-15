@@ -72,7 +72,7 @@ export default function Tooltip({ children, content }: TooltipProps) {
       }
 
       setPosition({
-        top: rect.top - 8, // 8px gap above the trigger
+        top: rect.top - 2,
         left: left,
       });
     }

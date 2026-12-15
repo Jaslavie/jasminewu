@@ -5,6 +5,7 @@ interface ArticleHeaderProps {
   title: string;
   date: string;
   readingTime?: string;
+  isDraft?: boolean;
   /** Optional line above the title, e.g. last updated. */
   eyebrow?: string;
   featuredImage?: {
@@ -20,6 +21,7 @@ export default function ArticleHeader({
   title,
   date,
   readingTime,
+  isDraft = false,
   eyebrow,
   featuredImage,
   muted = false,
@@ -57,6 +59,18 @@ export default function ArticleHeader({
             {date && readingTime ? <span className="text-inherit">•</span> : null}
             {readingTime ? (
               <p className="text-inherit">{readingTime} min read</p>
+            ) : null}
+            {isDraft ? <span className="text-inherit">•</span> : null}
+            {isDraft ? (
+              <span
+                className={`inline-flex items-center border px-1.5 py-[1px] text-[11px] leading-none tracking-[0.08em] ${
+                  muted
+                    ? "border-white/[0.12] text-white/[0.15]"
+                    : "border-white/25 text-[var(--color-text-subheading)]"
+                }`}
+              >
+                DRAFT
+              </span>
             ) : null}
           </div>
         ) : null}

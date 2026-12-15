@@ -433,25 +433,26 @@
   }
 
   .citation-tooltip a {
-    color: var(--theme-citation-color);
-    text-decoration: none;
-    transition: color 200ms ease;
-  }
-
-  .citation-tooltip a.link {
     color: inherit;
     text-decoration: underline;
     text-decoration-color: var(--theme-link-decoration);
     text-underline-offset: 4px;
+    transition: text-decoration-color 200ms ease;
   }
 
   .citation-tooltip a:hover {
-    color: var(--theme-citation-hover-color);
-  }
-
-  .citation-tooltip a.link:hover {
     color: inherit;
     text-decoration-color: var(--theme-link-hover-decoration);
+  }
+
+  .citation-tooltip a.link[data-link-icon="true"] {
+    text-decoration: none;
+    border-bottom: 1px solid var(--theme-link-decoration);
+  }
+
+  .citation-tooltip a.link[data-link-icon="true"]:hover {
+    text-decoration: none;
+    border-bottom-color: var(--theme-link-hover-decoration);
   }
 
   .theme-light .citation-tooltip {

@@ -39,6 +39,38 @@
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fen.wikipedia.org",
     "scrapedAt": "2026-12-15T21:36:38.191Z"
   },
+  "https://en.wikipedia.org/wiki/Experience_machine": {
+    "url": "https://en.wikipedia.org/wiki/Experience_machine",
+    "title": "Experience machine",
+    "description": "The experience machine or pleasure machine is a thought experiment put forward by philosopher Robert Nozick in his 1974 book Anarchy, State…",
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fen.wikipedia.org",
+    "scrapedAt": "2026-12-15T23:15:56.132Z"
+  },
+  "https://en.wikipedia.org/wiki/Jean_Baudrillard": {
+    "url": "https://en.wikipedia.org/wiki/Jean_Baudrillard",
+    "title": "Jean Baudrillard",
+    "description": "Jean Baudrillard was a French sociologist and philosopher with an interest in cultural studies. He is best known for his analyses of media,…",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/WikipediaBaudrillard20040612-cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fen.wikipedia.org",
+    "scrapedAt": "2026-12-15T22:25:05.668Z"
+  },
+  "https://en.wikipedia.org/wiki/Meno": {
+    "url": "https://en.wikipedia.org/wiki/Meno",
+    "title": "Meno",
+    "description": "",
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fen.wikipedia.org",
+    "scrapedAt": "2026-12-15T22:16:25.062Z"
+  },
+  "https://en.wikipedia.org/wiki/Project_Panama": {
+    "url": "https://en.wikipedia.org/wiki/Project_Panama",
+    "title": "Project Panama",
+    "description": "Project Panama is a destructive book scanning operation started in early 2024 by the American artificial intelligence corporation Anthropic…",
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fen.wikipedia.org",
+    "scrapedAt": "2026-12-15T23:15:56.155Z"
+  },
   "https://hai.stanford.edu/ai-index/2026-ai-index-report": {
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
     "title": "2026 AI index report",
@@ -55,6 +87,22 @@
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Flacabra.com",
     "scrapedAt": "2026-12-15T21:36:38.611Z"
   },
+  "https://philarchive.org/archive/VIDAAC": {
+    "url": "https://philarchive.org/archive/VIDAAC",
+    "title": "VIDAAC",
+    "description": "",
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fphilarchive.org",
+    "scrapedAt": "2026-12-15T22:16:25.091Z"
+  },
+  "https://phys.org/news/2026-02-frictionless-ai-human-growth.html": {
+    "url": "https://phys.org/news/2026-02-frictionless-ai-human-growth.html",
+    "title": "Frictionless AI comes at a human cost to learning, growth and connection",
+    "description": "Artificial intelligence is rapidly making intellectual work and social interaction easier, but that ease may come at a substantial psycholo…",
+    "image": "https://phys.b-cdn.net/tmpl/v6/img/medx308px.png",
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fphys.org",
+    "scrapedAt": "2026-12-15T22:16:25.092Z"
+  },
   "https://substack.com/home/post/p-154681274": {
     "url": "https://substack.com/home/post/p-154681274",
     "title": "Principles",
@@ -62,6 +110,14 @@
     "image": "https://substackcdn.com/image/fetch/$s_!CnfO!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fnabeelqu.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1404990252%26version%3D9",
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fsubstack.com",
     "scrapedAt": "2026-12-15T21:36:38.555Z"
+  },
+  "https://therepublicjournal.com/essays/the-real-and-the-unreal/": {
+    "url": "https://therepublicjournal.com/essays/the-real-and-the-unreal/",
+    "title": "The Real and the Unreal | The Republic",
+    "description": "",
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Ftherepublicjournal.com",
+    "scrapedAt": "2026-12-15T22:16:25.194Z"
   },
   "https://www.amazon.com/Design-Better-World-Meaningful-Sustainable/dp/0262047950": {
     "url": "https://www.amazon.com/Design-Better-World-Meaningful-Sustainable/dp/0262047950",
@@ -118,6 +174,14 @@
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fwww.sas.upenn.edu",
     "scrapedAt": "2026-12-15T21:36:39.511Z"
+  },
+  "https://www.slashcam.com/news/single/Google-DeepMind-Genie-3---generate-interactive-wor-19445.html": {
+    "url": "https://www.slashcam.com/news/single/Google-DeepMind-Genie-3---generate-interactive-wor-19445.html",
+    "title": "Google DeepMind Genie 3 - generate interactive worlds in real time",
+    "description": "Google DeepMind Genie 3 - generate interactive wor",
+    "image": "https://www.slashcam.de/images/news/genie3_2a400d-19445_PIC1.jpg",
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fwww.slashcam.com",
+    "scrapedAt": "2026-12-15T22:25:05.691Z"
   },
   "https://www.youtube.com/watch?v=H4dGpz6cnHo&list=PLVAh-MgDVqvDUEq6qDXqORBioE4Yhol_z": {
     "url": "https://www.youtube.com/watch?v=H4dGpz6cnHo&list=PLVAh-MgDVqvDUEq6qDXqORBioE4Yhol_z",

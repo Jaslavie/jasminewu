@@ -26,13 +26,9 @@ export default function FrankensteinNote() {
           content={
             <>
               Unfortunately, very unironically. See:{" "}
-              <a
-                href="https://en.wikipedia.org/wiki/Project_Panama"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <NoteLink href="https://en.wikipedia.org/wiki/Project_Panama">
                 Anthropic&apos;s Project Panama
-              </a>
+              </NoteLink>
             </>
           }
         />
