@@ -21,15 +21,15 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fdesignatuci.com",
-    "scrapedAt": "2026-12-15T21:36:37.987Z"
+    "scrapedAt": "2026-12-17T19:15:42.702Z"
   },
   "https://devpost.com/jaslavie": {
     "url": "https://devpost.com/jaslavie",
-    "title": "Devpost",
+    "title": "jaslavie",
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fdevpost.com",
-    "scrapedAt": "2026-12-15T21:36:38.106Z"
+    "scrapedAt": "2026-12-17T19:15:42.731Z"
   },
   "https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding": {
     "url": "https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding",
@@ -58,10 +58,10 @@
   "https://en.wikipedia.org/wiki/Meno": {
     "url": "https://en.wikipedia.org/wiki/Meno",
     "title": "Meno",
-    "description": "",
+    "description": "Meno is a Socratic dialogue written by Plato around 385 BC, but set at an earlier date around 402 BC. Meno begins the dialogue by asking So…",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fen.wikipedia.org",
-    "scrapedAt": "2026-12-15T22:16:25.062Z"
+    "scrapedAt": "2026-12-17T19:15:42.732Z"
   },
   "https://en.wikipedia.org/wiki/Project_Panama": {
     "url": "https://en.wikipedia.org/wiki/Project_Panama",
@@ -73,11 +73,19 @@
   },
   "https://hai.stanford.edu/ai-index/2026-ai-index-report": {
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "title": "2026 AI index report",
+    "title": "2026 ai index report",
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fhai.stanford.edu",
-    "scrapedAt": "2026-12-15T21:36:38.285Z"
+    "scrapedAt": "2026-12-17T19:15:42.913Z"
+  },
+  "https://iiif.library.cmu.edu/file/Simon_box00069_fld05349_bdl0001_doc0001/Simon_box00069_fld05349_bdl0001_doc0001.pdf": {
+    "url": "https://iiif.library.cmu.edu/file/Simon_box00069_fld05349_bdl0001_doc0001/Simon_box00069_fld05349_bdl0001_doc0001.pdf",
+    "title": "iiif.library.cmu.edu",
+    "description": "",
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fiiif.library.cmu.edu",
+    "scrapedAt": "2026-12-17T19:15:43.086Z"
   },
   "https://lacabra.com/": {
     "url": "https://lacabra.com/",
@@ -85,7 +93,7 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Flacabra.com",
-    "scrapedAt": "2026-12-15T21:36:38.611Z"
+    "scrapedAt": "2026-12-17T19:15:43.092Z"
   },
   "https://philarchive.org/archive/VIDAAC": {
     "url": "https://philarchive.org/archive/VIDAAC",
@@ -93,7 +101,7 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fphilarchive.org",
-    "scrapedAt": "2026-12-15T22:16:25.091Z"
+    "scrapedAt": "2026-12-17T19:15:43.095Z"
   },
   "https://phys.org/news/2026-02-frictionless-ai-human-growth.html": {
     "url": "https://phys.org/news/2026-02-frictionless-ai-human-growth.html",
@@ -117,7 +125,7 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Ftherepublicjournal.com",
-    "scrapedAt": "2026-12-15T22:16:25.194Z"
+    "scrapedAt": "2026-12-17T19:15:43.383Z"
   },
   "https://www.amazon.com/Design-Better-World-Meaningful-Sustainable/dp/0262047950": {
     "url": "https://www.amazon.com/Design-Better-World-Meaningful-Sustainable/dp/0262047950",
@@ -125,7 +133,7 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fwww.amazon.com",
-    "scrapedAt": "2026-12-15T21:36:38.841Z"
+    "scrapedAt": "2026-12-17T19:15:43.673Z"
   },
   "https://www.amazon.com/Frankenstein-Mary-Shelley/dp/0141439475": {
     "url": "https://www.amazon.com/Frankenstein-Mary-Shelley/dp/0141439475",
@@ -133,7 +141,7 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fwww.amazon.com",
-    "scrapedAt": "2026-12-15T21:37:55.323Z"
+    "scrapedAt": "2026-12-17T19:15:43.928Z"
   },
   "https://www.amazon.com/Mastery-Robert-Greene/dp/014312417X": {
     "url": "https://www.amazon.com/Mastery-Robert-Greene/dp/014312417X",
@@ -141,7 +149,7 @@
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fwww.amazon.com",
-    "scrapedAt": "2026-12-15T21:36:38.933Z"
+    "scrapedAt": "2026-12-17T19:15:44.005Z"
   },
   "https://www.anthropic.com/constitution": {
     "url": "https://www.anthropic.com/constitution",
@@ -169,11 +177,11 @@
   },
   "https://www.sas.upenn.edu/~cavitch/pdf-library/Nagel_Bat.pdf": {
     "url": "https://www.sas.upenn.edu/~cavitch/pdf-library/Nagel_Bat.pdf",
-    "title": "What Is It Like to Be a Bat? - Nagel",
+    "title": "sas.upenn.edu",
     "description": "",
     "image": null,
     "favicon": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fwww.sas.upenn.edu",
-    "scrapedAt": "2026-12-15T21:36:39.511Z"
+    "scrapedAt": "2026-12-17T19:15:44.236Z"
   },
   "https://www.slashcam.com/news/single/Google-DeepMind-Genie-3---generate-interactive-wor-19445.html": {
     "url": "https://www.slashcam.com/news/single/Google-DeepMind-Genie-3---generate-interactive-wor-19445.html",

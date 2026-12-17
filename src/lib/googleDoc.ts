@@ -252,7 +252,7 @@ async function fetchModifiedTimeWithKey(
     url.searchParams.set("key", apiKey);
 
     const res = await fetch(url.toString(), {
-      next: { revalidate: 60 },
+      cache: "no-store",
       headers: referer
         ? { Referer: referer, Origin: "https://drive.google.com" }
         : undefined,
@@ -314,7 +314,7 @@ export async function fetchGoogleDoc(
 
   try {
     const res = await fetch(exportUrl, {
-      next: { revalidate: 60 },
+      cache: "no-store",
       headers: {
         // Avoid odd empty responses from some Google edge caches.
         "User-Agent": "Mozilla/5.0 (compatible; jasminewu/1.0)",

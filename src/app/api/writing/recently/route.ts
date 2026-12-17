@@ -8,7 +8,7 @@ import {
   extractUrlsFromGoogleDocBlocks,
 } from "@/lib/linkPreview";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   const payload = await fetchGoogleDoc(THINKING_RECENTLY_DOC_ID);
@@ -22,7 +22,7 @@ export async function GET() {
     { ...payload, previews },
     {
       headers: {
-        "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300",
+        "Cache-Control": "private, no-store",
       },
     },
   );

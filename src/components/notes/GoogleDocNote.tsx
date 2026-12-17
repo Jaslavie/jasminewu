@@ -33,18 +33,12 @@ const failedPayload = (): GoogleDocPayload => ({
   error: "Failed to load this note.",
 });
 
-const GOOGLE_DOC_CACHE_TTL_MS = 60_000;
-
-type GoogleDocCacheEntry = {
-  expiresAt: number;
-  promise: Promise<GoogleDocPayload>;
-};
-
-const googleDocCache = new Map<string, GoogleDocCacheEntry>();
+// One fetch per endpoint per page load; cleared on full reload.
+const googleDocSessionCache = new Map<string, Promise<GoogleDocPayload>>();
 
 export function loadGoogleDoc(endpoint: string): Promise<GoogleDocPayload> {
-  const cached = googleDocCache.get(endpoint);
-  if (cached && cached.expiresAt > Date.now()) return cached.promise;
+  const cached = googleDocSessionCache.get(endpoint);
+  if (cached) return cached;
 
   const request = fetch(endpoint, { cache: "no-store" })
     .then(async (res) => {
@@ -53,10 +47,7 @@ export function loadGoogleDoc(endpoint: string): Promise<GoogleDocPayload> {
     })
     .catch(() => failedPayload());
 
-  googleDocCache.set(endpoint, {
-    expiresAt: Date.now() + GOOGLE_DOC_CACHE_TTL_MS,
-    promise: request,
-  });
+  googleDocSessionCache.set(endpoint, request);
   return request;
 }
 
